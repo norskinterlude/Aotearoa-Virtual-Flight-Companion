@@ -8,7 +8,7 @@ A free virtual airline companion app for **Microsoft Flight Simulator 2024**, in
 
 <p align="center">
   <img src="https://img.shields.io/badge/Simulator-MSFS%202024-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Platform-Web-222222?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Platform-Application-222222?style=for-the-badge&logo=googlechrome&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-In%20Beta-orange?style=for-the-badge" />
 </p>
 
