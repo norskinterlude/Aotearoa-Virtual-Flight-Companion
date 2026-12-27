@@ -19,7 +19,7 @@ A free virtual airline companion app for **Microsoft Flight Simulator 2024**, in
 - **Bookings:** filter routes by departure, arrival, aircraft and flight time.
 - **Fleet:** ATR 72-600, Dash 8 Q300, A320neo, A321neo, 787-9 and 777-300ER.
 - **Automatic flight filing:** detects taxi, take-off, cruise and landing through SimConnect, and records block time and landing rate.
-- **SimBrief:** opens a pre-filled flight plan in your browser. A320 flights use the iniBuilds A320neo V2 airframe.
+- **SimBrief:** opens a pre-filled flight plan in your browser.
 - **Live map:** your aircraft on OpenStreetMap, plus other pilots who choose to share.
 - **Pilot career:** ranks from Cadet to Check and Training Captain, awards, tours and landing stats.
 - **Community:** search for pilots, follow them and see verified ticks.
